@@ -1,0 +1,6 @@
+assignment_pattern,inputer_actor,reviewer_actor,approver_actor,direct_close_sod_safe,escalated_path_sod_safe
+Semua peran terpisah (3 individu),P1,P2,P3,True,True
+Inputer merangkap Reviewer (2 individu),P1,P1,P2,False,False
+Reviewer merangkap Approver (2 individu),P1,P2,P2,True,False
+Inputer merangkap Approver (2 individu),P1,P2,P1,True,False
+Satu individu memegang 3 peran (1 individu),P1,P1,P1,False,False

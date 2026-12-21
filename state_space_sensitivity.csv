@@ -1,0 +1,6 @@
+max_steps,reachable_states_A_B,requests_checked_A_B,design_A_p2_p3_violations,design_A_violation_pct,design_B_all_violations,design_A_revise_only_states,design_A_revise_only_violations,design_A_revise_only_pct
+4,14,336,9,64.3,0,15,7,46.7
+6,26,624,21,80.8,0,36,21,58.3
+8,38,912,33,86.8,0,69,47,68.1
+10,50,1200,45,90.0,0,119,87,73.1
+12,62,1488,57,91.9,0,188,146,77.7
