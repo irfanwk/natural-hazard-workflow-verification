@@ -1,0 +1,169 @@
+source_state,ticket_status,step_status,action,action_label,role,decision,reason,target_state
+Open,Open,none,Submit,Submit,Inputer,ACCEPT,legal_transition,InProgress_sub
+Open,Open,none,Submit,Submit,Reviewer,REJECT,unauthorized_role,Open
+Open,Open,none,Submit,Submit,Approver,REJECT,unauthorized_role,Open
+Open,Open,none,Submit,Submit,Holding,REJECT,unauthorized_role,Open
+Open,Open,none,Approve_Rev_Esc,Approve Reviewer [Escalate],Inputer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_Rev_Esc,Approve Reviewer [Escalate],Reviewer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_Rev_Esc,Approve Reviewer [Escalate],Approver,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_Rev_Esc,Approve Reviewer [Escalate],Holding,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_Rev_Close,Approve Reviewer [Direct Close],Inputer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_Rev_Close,Approve Reviewer [Direct Close],Reviewer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_Rev_Close,Approve Reviewer [Direct Close],Approver,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_Rev_Close,Approve Reviewer [Direct Close],Holding,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_App,Approve Approver,Inputer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_App,Approve Approver,Reviewer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_App,Approve Approver,Approver,REJECT,invalid_action_for_state,Open
+Open,Open,none,Approve_App,Approve Approver,Holding,REJECT,invalid_action_for_state,Open
+Open,Open,none,Revise,Revise,Inputer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Revise,Revise,Reviewer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Revise,Revise,Approver,REJECT,invalid_action_for_state,Open
+Open,Open,none,Revise,Revise,Holding,REJECT,invalid_action_for_state,Open
+Open,Open,none,Reopen,Reopen,Inputer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Reopen,Reopen,Reviewer,REJECT,invalid_action_for_state,Open
+Open,Open,none,Reopen,Reopen,Approver,REJECT,invalid_action_for_state,Open
+Open,Open,none,Reopen,Reopen,Holding,REJECT,invalid_action_for_state,Open
+InProgress_sub,In Progress,submitted,Submit,Submit,Inputer,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Submit,Submit,Reviewer,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Submit,Submit,Approver,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Submit,Submit,Holding,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_Rev_Esc,Approve Reviewer [Escalate],Inputer,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_Rev_Esc,Approve Reviewer [Escalate],Reviewer,ACCEPT,legal_transition,InProgress_rev
+InProgress_sub,In Progress,submitted,Approve_Rev_Esc,Approve Reviewer [Escalate],Approver,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_Rev_Esc,Approve Reviewer [Escalate],Holding,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_Rev_Close,Approve Reviewer [Direct Close],Inputer,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_Rev_Close,Approve Reviewer [Direct Close],Reviewer,ACCEPT,legal_transition,Closed_dir
+InProgress_sub,In Progress,submitted,Approve_Rev_Close,Approve Reviewer [Direct Close],Approver,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_Rev_Close,Approve Reviewer [Direct Close],Holding,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_App,Approve Approver,Inputer,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_App,Approve Approver,Reviewer,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_App,Approve Approver,Approver,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Approve_App,Approve Approver,Holding,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Revise,Revise,Inputer,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Revise,Revise,Reviewer,ACCEPT,legal_transition,Revise
+InProgress_sub,In Progress,submitted,Revise,Revise,Approver,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Revise,Revise,Holding,REJECT,unauthorized_role,InProgress_sub
+InProgress_sub,In Progress,submitted,Reopen,Reopen,Inputer,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Reopen,Reopen,Reviewer,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Reopen,Reopen,Approver,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_sub,In Progress,submitted,Reopen,Reopen,Holding,REJECT,invalid_action_for_state,InProgress_sub
+InProgress_rev,In Progress,reviewed,Submit,Submit,Inputer,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Submit,Submit,Reviewer,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Submit,Submit,Approver,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Submit,Submit,Holding,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_Rev_Esc,Approve Reviewer [Escalate],Inputer,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_Rev_Esc,Approve Reviewer [Escalate],Reviewer,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_Rev_Esc,Approve Reviewer [Escalate],Approver,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_Rev_Esc,Approve Reviewer [Escalate],Holding,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_Rev_Close,Approve Reviewer [Direct Close],Inputer,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_Rev_Close,Approve Reviewer [Direct Close],Reviewer,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_Rev_Close,Approve Reviewer [Direct Close],Approver,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_Rev_Close,Approve Reviewer [Direct Close],Holding,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_App,Approve Approver,Inputer,REJECT,unauthorized_role,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_App,Approve Approver,Reviewer,REJECT,unauthorized_role,InProgress_rev
+InProgress_rev,In Progress,reviewed,Approve_App,Approve Approver,Approver,ACCEPT,legal_transition,Closed_app
+InProgress_rev,In Progress,reviewed,Approve_App,Approve Approver,Holding,REJECT,unauthorized_role,InProgress_rev
+InProgress_rev,In Progress,reviewed,Revise,Revise,Inputer,REJECT,unauthorized_role,InProgress_rev
+InProgress_rev,In Progress,reviewed,Revise,Revise,Reviewer,REJECT,unauthorized_role,InProgress_rev
+InProgress_rev,In Progress,reviewed,Revise,Revise,Approver,ACCEPT,legal_transition,Revise
+InProgress_rev,In Progress,reviewed,Revise,Revise,Holding,REJECT,unauthorized_role,InProgress_rev
+InProgress_rev,In Progress,reviewed,Reopen,Reopen,Inputer,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Reopen,Reopen,Reviewer,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Reopen,Reopen,Approver,REJECT,invalid_action_for_state,InProgress_rev
+InProgress_rev,In Progress,reviewed,Reopen,Reopen,Holding,REJECT,invalid_action_for_state,InProgress_rev
+Revise,Revise,revised,Submit,Submit,Inputer,ACCEPT,legal_transition,InProgress_sub
+Revise,Revise,revised,Submit,Submit,Reviewer,REJECT,unauthorized_role,Revise
+Revise,Revise,revised,Submit,Submit,Approver,REJECT,unauthorized_role,Revise
+Revise,Revise,revised,Submit,Submit,Holding,REJECT,unauthorized_role,Revise
+Revise,Revise,revised,Approve_Rev_Esc,Approve Reviewer [Escalate],Inputer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_Rev_Esc,Approve Reviewer [Escalate],Reviewer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_Rev_Esc,Approve Reviewer [Escalate],Approver,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_Rev_Esc,Approve Reviewer [Escalate],Holding,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_Rev_Close,Approve Reviewer [Direct Close],Inputer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_Rev_Close,Approve Reviewer [Direct Close],Reviewer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_Rev_Close,Approve Reviewer [Direct Close],Approver,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_Rev_Close,Approve Reviewer [Direct Close],Holding,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_App,Approve Approver,Inputer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_App,Approve Approver,Reviewer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_App,Approve Approver,Approver,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Approve_App,Approve Approver,Holding,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Revise,Revise,Inputer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Revise,Revise,Reviewer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Revise,Revise,Approver,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Revise,Revise,Holding,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Reopen,Reopen,Inputer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Reopen,Reopen,Reviewer,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Reopen,Reopen,Approver,REJECT,invalid_action_for_state,Revise
+Revise,Revise,revised,Reopen,Reopen,Holding,REJECT,invalid_action_for_state,Revise
+Closed_dir,Closed,reviewed (direct),Submit,Submit,Inputer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Submit,Submit,Reviewer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Submit,Submit,Approver,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Submit,Submit,Holding,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_Rev_Esc,Approve Reviewer [Escalate],Inputer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_Rev_Esc,Approve Reviewer [Escalate],Reviewer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_Rev_Esc,Approve Reviewer [Escalate],Approver,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_Rev_Esc,Approve Reviewer [Escalate],Holding,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_Rev_Close,Approve Reviewer [Direct Close],Inputer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_Rev_Close,Approve Reviewer [Direct Close],Reviewer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_Rev_Close,Approve Reviewer [Direct Close],Approver,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_Rev_Close,Approve Reviewer [Direct Close],Holding,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_App,Approve Approver,Inputer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_App,Approve Approver,Reviewer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_App,Approve Approver,Approver,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Approve_App,Approve Approver,Holding,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Revise,Revise,Inputer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Revise,Revise,Reviewer,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Revise,Revise,Approver,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Revise,Revise,Holding,REJECT,invalid_action_for_state,Closed_dir
+Closed_dir,Closed,reviewed (direct),Reopen,Reopen,Inputer,REJECT,unauthorized_role,Closed_dir
+Closed_dir,Closed,reviewed (direct),Reopen,Reopen,Reviewer,ACCEPT,legal_transition,Reopen
+Closed_dir,Closed,reviewed (direct),Reopen,Reopen,Approver,REJECT,unauthorized_role,Closed_dir
+Closed_dir,Closed,reviewed (direct),Reopen,Reopen,Holding,REJECT,unauthorized_role,Closed_dir
+Closed_app,Closed,approved,Submit,Submit,Inputer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Submit,Submit,Reviewer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Submit,Submit,Approver,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Submit,Submit,Holding,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_Rev_Esc,Approve Reviewer [Escalate],Inputer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_Rev_Esc,Approve Reviewer [Escalate],Reviewer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_Rev_Esc,Approve Reviewer [Escalate],Approver,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_Rev_Esc,Approve Reviewer [Escalate],Holding,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_Rev_Close,Approve Reviewer [Direct Close],Inputer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_Rev_Close,Approve Reviewer [Direct Close],Reviewer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_Rev_Close,Approve Reviewer [Direct Close],Approver,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_Rev_Close,Approve Reviewer [Direct Close],Holding,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_App,Approve Approver,Inputer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_App,Approve Approver,Reviewer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_App,Approve Approver,Approver,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Approve_App,Approve Approver,Holding,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Revise,Revise,Inputer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Revise,Revise,Reviewer,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Revise,Revise,Approver,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Revise,Revise,Holding,REJECT,invalid_action_for_state,Closed_app
+Closed_app,Closed,approved,Reopen,Reopen,Inputer,REJECT,unauthorized_role,Closed_app
+Closed_app,Closed,approved,Reopen,Reopen,Reviewer,REJECT,unauthorized_role,Closed_app
+Closed_app,Closed,approved,Reopen,Reopen,Approver,ACCEPT,legal_transition,Reopen
+Closed_app,Closed,approved,Reopen,Reopen,Holding,REJECT,unauthorized_role,Closed_app
+Reopen,Reopen,Reopen,Submit,Submit,Inputer,ACCEPT,legal_transition,InProgress_sub
+Reopen,Reopen,Reopen,Submit,Submit,Reviewer,REJECT,unauthorized_role,Reopen
+Reopen,Reopen,Reopen,Submit,Submit,Approver,REJECT,unauthorized_role,Reopen
+Reopen,Reopen,Reopen,Submit,Submit,Holding,REJECT,unauthorized_role,Reopen
+Reopen,Reopen,Reopen,Approve_Rev_Esc,Approve Reviewer [Escalate],Inputer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_Rev_Esc,Approve Reviewer [Escalate],Reviewer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_Rev_Esc,Approve Reviewer [Escalate],Approver,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_Rev_Esc,Approve Reviewer [Escalate],Holding,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_Rev_Close,Approve Reviewer [Direct Close],Inputer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_Rev_Close,Approve Reviewer [Direct Close],Reviewer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_Rev_Close,Approve Reviewer [Direct Close],Approver,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_Rev_Close,Approve Reviewer [Direct Close],Holding,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_App,Approve Approver,Inputer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_App,Approve Approver,Reviewer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_App,Approve Approver,Approver,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Approve_App,Approve Approver,Holding,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Revise,Revise,Inputer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Revise,Revise,Reviewer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Revise,Revise,Approver,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Revise,Revise,Holding,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Reopen,Reopen,Inputer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Reopen,Reopen,Reviewer,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Reopen,Reopen,Approver,REJECT,invalid_action_for_state,Reopen
+Reopen,Reopen,Reopen,Reopen,Reopen,Holding,REJECT,invalid_action_for_state,Reopen
